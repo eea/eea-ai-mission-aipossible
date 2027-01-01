@@ -22,7 +22,7 @@ cryptography==50.0.2
 cssselect==1.6.0
 defusedxml==0.7.1
 et-xmlfile==2.0.0
-fastapi==0.165.0
+fastapi==0.170.1
 filelock==4.3.2
 formerly==0.1.0
 frostwork==0.2.2
@@ -42,13 +42,13 @@ jiter==0.19.0
 jmespath==1.1.0
 lxml==6.2.1
 multidict==7.2.1
-openai==3.60.0
+openai==3.76.1
 openpyxl==3.1.5
 opentelemetry-api==1.45.2
 packaging==26.4
 parsel==1.12.1
 platformdirs==4.14.9
-playwright==1.65.2
+playwright==1.66.1
 pluggy==1.7.0
 propcache==0.5.4
 protego==0.7.0
@@ -60,7 +60,7 @@ pydispatcher==2.0.7
 pygments==2.21.0
 pyopenssl==26.4.0
 pytest==9.2.0
-python-multipart==0.0.34
+python-multipart==0.0.37
 queuelib==1.10.0
 requests==2.34.2
 requests-file==3.0.1
@@ -75,7 +75,7 @@ twisted==26.10.0
 typing-extensions==4.16.0
 typing-inspection==0.4.5
 urllib3==2.8.0
-uvicorn==0.55.0
+uvicorn==0.58.0
 w3lib==2.6.0
 yarl==1.25.1
 zope-interface==8.7
